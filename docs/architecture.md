@@ -25,7 +25,7 @@ This project implements a classic serverless architecture that maps directly to 
                                        ▼
                               ┌──────────────────┐
                               │     Lambda       │
-                              │  (Python 3.12)   │
+                              │  (Python 3.14)   │
                               └────────┬─────────┘
                                        │
                                        ▼
