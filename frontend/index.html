@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Practitioner Portfolio | AWS Project</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="profile">
+                <div class="avatar">KM</div>
+                <div class="intro">
+                    <h1>Kenneth Marful</h1>
+                    <p class="title">AWS Certified Cloud Practitioner</p>
+                    <p class="location">Accra, Ghana</p>
+                </div>
+            </div>
+            <div class="visitor-counter">
+                <span class="counter-label">Visitors</span>
+                <span id="visitor-count">...</span>
+            </div>
+        </header>
+
+        <!-- About -->
+        <section class="card">
+            <h2>About Me</h2>
+            <p>
+                Passionate about cloud computing and continuous learning. 
+                This website is a hands-on project built entirely on AWS serverless services 
+                to demonstrate practical knowledge of the AWS Cloud Practitioner domains.
+            </p>
+        </section>
+
+        <!-- Skills -->
+        <section class="card">
+            <h2>Core Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">Amazon S3</div>
+                <div class="skill">CloudFront</div>
+                <div class="skill">AWS Lambda</div>
+                <div class="skill">API Gateway</div>
+                <div class="skill">DynamoDB</div>
+                <div class="skill">IAM</div>
+                <div class="skill">CloudWatch</div>
+                <div class="skill">AWS SAM</div>
+            </div>
+        </section>
+
+        <!-- Project -->
+        <section class="card">
+            <h2>This Project</h2>
+            <p>
+                This portfolio is hosted using a private S3 bucket fronted by CloudFront.
+                The live visitor counter is powered by API Gateway → Lambda → DynamoDB.
+                The entire infrastructure is defined as code using AWS SAM.
+            </p>
+            <ul class="project-points">
+                <li>100% Serverless architecture</li>
+                <li>Designed to stay within AWS Free Tier</li>
+                <li>Infrastructure as Code (IaC)</li>
+                <li>Least privilege IAM roles</li>
+                <li>HTTPS enforced via CloudFront</li>
+            </ul>
+        </section>
+
+        <!-- Certification -->
+        <section class="card highlight">
+            <h2>Certification</h2>
+            <p><strong>AWS Certified Cloud Practitioner</strong></p>
+            <p class="muted">Valid knowledge of cloud concepts, security, technology, and billing.</p>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Built with AWS • Free Tier friendly • Cloud Practitioner Capstone Project</p>
+            <p class="small">View the source code on GitHub</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
