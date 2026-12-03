@@ -3,7 +3,7 @@
 A personal portfolio site hosted entirely on AWS serverless services, with a live visitor counter. I built and deployed it myself to turn Cloud Practitioner knowledge into hands-on practice.
 
 **Live site:** https://d19kskzf7zmx7z.cloudfront.net
-
+**Certification:** [AWS Certified Cloud Practitioner](https://www.credly.com/badges/2c435ba5-4ef0-44f8-9c71-5b519c9d4170/public_url)
 ![Screenshot of the deployed site](docs/Screenshot.png)
 <!-- Save a screenshot of the live site as docs/Screenshot.png -->
 
