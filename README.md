@@ -4,8 +4,8 @@ A personal portfolio site hosted entirely on AWS serverless services, with a liv
 
 **Live site:** https://d19kskzf7zmx7z.cloudfront.net
 
-![Screenshot of the deployed site](docs/screenshot.png)
-<!-- Save a screenshot of the live site as docs/screenshot.png -->
+![Screenshot of the deployed site](docs/Screenshot.png)
+<!-- Save a screenshot of the live site as docs/Screenshot.png -->
 
 ---
 
