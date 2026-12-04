@@ -183,3 +183,49 @@ footer .small {
         align-self: stretch;
     }
 }
+
+/* Links */
+a {
+    color: #fbbf24;                 /* amber: stands out against the blue theme */
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: 500;
+}
+
+a:visited {
+    color: #fcd34d;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+/* Links */
+a {
+    color: #9caf88;                 /* teal: stands out against the blue theme */
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: 500;
+}
+
+a:visited {
+    color: #9caf88;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
